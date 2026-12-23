@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-23
+
+### Fixed
+
+- `find_devices()` returns a failed result instead of raising when the
+  NI-DAQmx driver isn't installed or doesn't support the platform.
+- The Postgres sink's log-safe connection description is now a valid URI
+  (`postgres://host:port/db.schema`). It still leaves out the user name and
+  password.
+
+### Changed
+
+- Requires `anyio` 4.14 or newer.
+- The documentation link on PyPI points to the current docs site,
+  <https://nidaqlib.graysonbellamy.dev/>.
+
 ## [0.3.0] - 2026-05-15
 
 ### Unified API (v1)
@@ -202,6 +218,7 @@ old names are removed.
   stored the enum object as-is, breaking JSON round-trip whenever
   `terminal_config` was set.
 
+[0.3.1]: https://github.com/GraysonBellamy/nidaqlib/releases/tag/v0.3.1
 [0.3.0]: https://github.com/GraysonBellamy/nidaqlib/releases/tag/v0.3.0
 [0.2.0]: https://github.com/GraysonBellamy/nidaqlib/releases/tag/v0.2.0
 [0.1.0]: https://github.com/GraysonBellamy/nidaqlib/releases/tag/v0.1.0
