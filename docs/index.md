@@ -1,4 +1,5 @@
 ---
+seo_title: "nidaqlib: NI-DAQmx Data Acquisition in Python"
 description: nidaqlib is a typed, async/sync NI-DAQmx acquisition layer for Python — declarative task specs, block-oriented reads, TDMS/Parquet logging, and hardware-free tests.
 ---
 
